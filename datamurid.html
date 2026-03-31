@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style>
+		body {
+			font-family: arial;
+			margin: 0;
+			padding: 20px;
+			background-color: whitesmoke;
+			color: #333;
+			line-height: 1.6;
+		}
+		header img{
+			width: 100%;
+			display: flex;
+		}
+		section {
+			margin-top: 30px;
+			color: black;
+		}
+		h2 {
+			color: orange;
+		}
+		.motto {
+			background-color: lightgrey;
+			color: black;
+			font-family: arial;
+			text-align: center;
+			padding: 10px;
+			border-radius: 10px;
+			margin-top: 20px;
+		}
+		nav{
+			width: 100%;
+			margin: 0;
+			background-color: grey;
+		}
+		nav ul{
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			display: flex;
+		}
+		nav ul li{
+			padding: 10px 20px;
+		}
+		nav ul li a{
+			text-decoration: none;
+			color: white;
+			font-weight: bold;
+		}
+		nav ul li a:hover{
+			background-color: darkgrey;
+			color: white;
+		}
+		footer{
+			background-color: black;
+			color: white;
+			text-align: center;
+			padding: 15px;
+			font-size: 14px;
+			margin-top: 40px;
+		}
+		.tabble-wrapper{
+			overflow-x: auto;
+			background-color: var(--card-bg);
+			border-radius: 0.5rem;
+			box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+            border: 1px solid var(--border-color);
+		}
+		.data-table{
+			width: 100%;
+			border-collapse: collapse;
+			text-align: left;
+		}
+		.data-table th{
+        	background-color: #e2e8f0;
+            color: #333;
+            font-weight: bold;
+        }
+		.data-table th, .data-table td{
+			padding: 1rem;
+			border-bottom: 1px solid var(--border-color);
+        }
+	</style>
+</head>
+<body>
+<header>
+	<img src="KOP SMAN 1 SLEMAN_Gabriella (1).png">
+</header>
+<nav>
+	<ul>
+		<li><a href="index.html">Beranda</a></li>
+		<li><a href="berita.html">Berita</a></li>
+		<li><a href="sejarah.html">Sejarah Sekolah</a></li>
+		<li><a href="sarana.html">Sarana & Prasarana</a></li>
+		<li><a href="datamurid.html">Data Murid</a></li>
+	</ul>
+</nav>
+
+<section>
+<h1>DATA MURID</h1>
+<b><p>Data Murid SMAN 1 Sleman</p></b>
+<b><p>Tahun pelajaran 2025/2026</p></b>
+<table class="data-table">
+	<thead>
+		<tr>
+			<th>Tingkat Pendidikan</th>
+			<th>L</th>
+			<TH>P</TH>
+			<th>Total</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>Tingkat 10</td>
+			<td>71</td>
+			<td>181</td>
+			<td>252</td>
+		</tr>
+        <tr>
+        	<td>Tingkat 11</td>
+            <td>85</td>
+            <td>167</td>
+            <td>252</td>
+        </tr>
+        <tr>
+        	<td>Tingkat 12</td>
+            <td>76</td>
+            <td>176</td>
+            <td>252</td>
+        </tr>
+        <tr>
+        	<td>Total</td>
+            <td>261</td>
+            <td>495</td>
+            <td>756</td>
+        </tr>
+	</tbody>
+</table>
+</section>
+<footer>
+        <p>&copy; 2026 SMAN 1 Sleman. Informasi Sejarah Sekolah.</p>
+</footer>
+</body>
+</html>
